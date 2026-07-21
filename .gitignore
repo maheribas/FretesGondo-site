@@ -1,3 +1,6 @@
 .DS_Store
 Thumbs.db
 *.log
+git add assets/
+git commit -m "Adiciona pasta de assets"
+git push
